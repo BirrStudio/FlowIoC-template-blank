@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "com.birrstudio.flowioc.core": {
-      "version": "1.46.2",
+      "version": "1.47.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {
