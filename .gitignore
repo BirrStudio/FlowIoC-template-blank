@@ -86,6 +86,7 @@ crashlytics-build.properties
 !/[Ll]ibrary/AddressablesConfig.dat
 
 /[Ll]ibrary/com.unity.addressables/AddressablesBuildTEP.json
+/[Ll]ibrary/com.unity.addressables/AddressablesBuildSteps.json
 /[Ll]ibrary/com.unity.addressables/buildlayout.json
 /[Ll]ibrary/com.unity.addressables/AnalyzeData/AnalyzeRuleData.json
 
